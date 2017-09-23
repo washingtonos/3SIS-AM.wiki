@@ -2,6 +2,11 @@ Welcome to the 3SIS-AM wiki!
 
 Trabalho de Qr code
 
+Fluxo de Login
 ![](https://github.com/Biggestone/Images-for-project-QR-code/blob/master/Fluxo%20Login.png)
 
+![](https://github.com/Biggestone/Images-for-project-QR-code/blob/master/Fluxo%20login%201.png)
 
+
+Fluxo de Cadastro
+![](https://github.com/Biggestone/Images-for-project-QR-code/blob/master/Fluxo%20cadastro.png)
