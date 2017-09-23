@@ -12,3 +12,11 @@ Trabalho de Qr code
 # Fluxo de Cadastro
 
 ![](https://github.com/Biggestone/Images-for-project-QR-code/blob/master/Fluxo%20cadastro.png)
+
+# Fluxo Compra
+
+![](https://github.com/Biggestone/Images-for-project-QR-code/blob/master/Fluxo%20comprar%200.png)
+
+![](https://github.com/Biggestone/Images-for-project-QR-code/blob/master/Fluxo%20comprar%201.png)
+
+![](https://github.com/Biggestone/Images-for-project-QR-code/blob/master/Fluxo%20comprar%202.png)
