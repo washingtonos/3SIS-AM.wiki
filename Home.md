@@ -13,6 +13,10 @@ Trabalho de Qr code
 
 ![](https://github.com/Biggestone/Images-for-project-QR-code/blob/master/Fluxo%20cadastro.png)
 
+# Fluxo Minha Conta
+
+![](https://github.com/Biggestone/Images-for-project-QR-code/blob/master/Fluxo%20minha%20conta.png)
+
 # Fluxo Compra
 
 ![](https://github.com/Biggestone/Images-for-project-QR-code/blob/master/Fluxo%20comprar%200.png)
