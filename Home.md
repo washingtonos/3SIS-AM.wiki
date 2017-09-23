@@ -26,3 +26,21 @@ Trabalho de Qr code
 ![](https://github.com/Biggestone/Images-for-project-QR-code/blob/master/Fluxo%20comprar%202.png)
 
 ![](https://github.com/Biggestone/Images-for-project-QR-code/blob/master/Fluxo%20comprar%203.png)
+
+# Fluxo Venda
+
+![](https://github.com/Biggestone/Images-for-project-QR-code/blob/master/Fluxo%20vender%200.png)
+
+![](https://github.com/Biggestone/Images-for-project-QR-code/blob/master/Fluxo%20vender%201.png)
+
+![](https://github.com/Biggestone/Images-for-project-QR-code/blob/master/Fluxo%20vender%202.png)
+
+![](https://github.com/Biggestone/Images-for-project-QR-code/blob/master/Fluxo%20vender%203.png)
+
+![](https://github.com/Biggestone/Images-for-project-QR-code/blob/master/Fluxo%20vender%204.png)
+
+![](https://github.com/Biggestone/Images-for-project-QR-code/blob/master/Fluxo%20vender%205.png)
+
+![](https://github.com/Biggestone/Images-for-project-QR-code/blob/master/Fluxo%20vender%206.png)
+
+![](https://github.com/Biggestone/Images-for-project-QR-code/blob/master/Fluxo%20vender%207.png)
