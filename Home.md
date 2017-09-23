@@ -8,6 +8,7 @@ ID de elementos de View no XML:
 * Button: bt_nome_do_id
 * EditText: et_nome_do_id
 * TextView: tv_nome_do_id
+* ImageView: imv_nome_do_id
 
 ## Classe
 ### Elemento de View, como Button, EditText, TextView etc:
@@ -15,6 +16,7 @@ ID de elementos de View no XML:
 * Button:   btNomeIdDaVariávelNoXml
 * EditText: etNomeIdDaVariávelNoXml
 * TextView: tvNomeIdDaVariávelNoXml
+* ImageView: imvNomeIdDaVariávelNoXml
 
 ### Outras Classes:
 Vamos apenas seguir o nome da classe em minúsculo para näo nos dar trabalho extra de mapear tudo, por exemplo:
