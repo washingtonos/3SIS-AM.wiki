@@ -31,6 +31,8 @@ Trabalho de Qr code
 
 ![](https://github.com/Biggestone/Images-for-project-QR-code/blob/master/Fluxo%20vender%200.png)
 
+![](https://github.com/Biggestone/Images-for-project-QR-code/blob/master/Fluxo%20vender1.png)
+
 ![](https://github.com/Biggestone/Images-for-project-QR-code/blob/master/Fluxo%20vender%201.png)
 
 ![](https://github.com/Biggestone/Images-for-project-QR-code/blob/master/Fluxo%20vender%202.png)
