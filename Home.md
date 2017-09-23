@@ -1,6 +1,21 @@
 Welcome to the 3SIS-AM wiki!
 
-Trabalho de Qr code
+# Trabalho de Qr code
+
+## XML
+ID de elementos de View no XML:
+Button: bt_nome_do_id
+* EditText: et__nome_do_id
+* TextView: tv__nome_do_id
+
+## Classe
+### Elemento de View, como Button, EditText, TextView etc:
+* Button   -> btNomeIdDaVariávelNoXml
+* EditText -> etNomeIdDaVariávelNoXml
+* TextView -> tvNomeIdDaVariávelNoXml
+
+
+
 
 # Fluxo de Login
 
