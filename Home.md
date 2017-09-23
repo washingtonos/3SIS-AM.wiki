@@ -4,16 +4,26 @@ Welcome to the 3SIS-AM wiki!
 
 ## XML
 ID de elementos de View no XML:
-Button: bt_nome_do_id
-* EditText: et__nome_do_id
-* TextView: tv__nome_do_id
+
+* Button: bt_nome_do_id
+* EditText: et_nome_do_id
+* TextView: tv_nome_do_id
 
 ## Classe
 ### Elemento de View, como Button, EditText, TextView etc:
-* Button   -> btNomeIdDaVariávelNoXml
-* EditText -> etNomeIdDaVariávelNoXml
-* TextView -> tvNomeIdDaVariávelNoXml
 
+* Button:   btNomeIdDaVariávelNoXml
+* EditText: etNomeIdDaVariávelNoXml
+* TextView: tvNomeIdDaVariávelNoXml
+
+### Outras Classes:
+Vamos apenas seguir o nome da classe em minúsculo para näo nos dar trabalho extra de mapear tudo, por exemplo:
+
+* FileInputStream fileInputStream;
+
+Se for lista, usaremos o nome da varíavel seguido do nome da classe que ela guardará no plural, por exemplo:
+* List<String> listaStrings;
+* List<Aluno> listaAlunos;
 
 
 
