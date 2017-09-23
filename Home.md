@@ -20,3 +20,5 @@ Trabalho de Qr code
 ![](https://github.com/Biggestone/Images-for-project-QR-code/blob/master/Fluxo%20comprar%201.png)
 
 ![](https://github.com/Biggestone/Images-for-project-QR-code/blob/master/Fluxo%20comprar%202.png)
+
+![](https://github.com/Biggestone/Images-for-project-QR-code/blob/master/Fluxo%20comprar%203.png)
