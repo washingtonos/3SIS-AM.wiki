@@ -40,6 +40,8 @@ Se for lista, usaremos o nome da varíavel seguido do nome da classe que ela gua
 
 ![](https://github.com/Biggestone/Images-for-project-QR-code/blob/master/Fluxo%20cadastro.png)
 
+# Fluxo de Cadastro cartão
+
 ![](https://github.com/Biggestone/Images-for-project-QR-code/blob/master/Fluxo%20cadastro%20cartao.png)
 
 # Fluxo configuração de perfil
@@ -47,7 +49,7 @@ Se for lista, usaremos o nome da varíavel seguido do nome da classe que ela gua
 ![](https://github.com/Biggestone/Images-for-project-QR-code/blob/master/Configuracao%20de%20conta.png)
 
 
-#Fluxo edição de cartão
+# Fluxo edição de cartão
 ![](https://github.com/Biggestone/Images-for-project-QR-code/blob/master/Configuracao%20de%20cart%C3%A3o.png)
 
 # Fluxo Minha Conta
