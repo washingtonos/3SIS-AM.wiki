@@ -48,10 +48,13 @@ Se for lista, usaremos o nome da varíavel seguido do nome da classe que ela gua
 
 ![](https://github.com/Biggestone/Images-for-project-QR-code/blob/master/Configuracao%20de%20cartao.png)
 
+#Fluxo edição de cartão
+
 
 # Fluxo Minha Conta
 
 ![](https://github.com/Biggestone/Images-for-project-QR-code/blob/master/Fluxo%20minha%20conta.png)
+
 
 # Fluxo Compra
 
